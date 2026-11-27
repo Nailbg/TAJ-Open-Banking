@@ -20,10 +20,33 @@ I used the Open Banking Portal as the first application of a reusable frontend t
 
 ## Screens
 
-- Services: all services, create account, view accounts (list and individual)
-- Transactions: transfer funds to one or many recipients, history, transaction query
-- Vendor KYC: four-step business account verification
-- Mobile: transfer funds flow
+The visual design is my own: I created this look to replace the bank's legacy style.
+
+**Services home.** Every service as a card, grouped by area, with notifications in the header.
+
+![Services home](screens/services.png)
+
+**Transfer funds.** Search saved beneficiaries, select several, and pay them in one transfer.
+
+![Transfer funds](screens/transfer-funds.png)
+
+**Transaction history.** The shared data table with search, sortable columns and pagination.
+
+![Transaction history](screens/transaction-history.png)
+
+**View accounts.** The same table with its column picker open.
+
+![View accounts](screens/view-accounts.png)
+
+**Vendor KYC.** Step two of the four-step business verification, with the progress bar under the header.
+
+![Vendor KYC](screens/vendor-kyc.png)
+
+**Mobile.** Choosing a bank in the transfer flow.
+
+<img src="screens/mobile-transfer.png" alt="Mobile transfer flow" width="300">
+
+All names, account numbers and amounts shown are sample data.
 
 ## Outcome
 
